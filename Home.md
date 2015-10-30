@@ -5,4 +5,5 @@ What I am trying to do here is to block any traffic I don't want to touch my pre
 
 So this is the general approach I am taking.
 (Yes, this is in fact a basic boring flowchart. No fancy UML here!)
-https://raw.githubusercontent.com/ctevans/CMPUT-333-Firewall/master/firewall%20expectations.png
+
+![](https://raw.githubusercontent.com/ctevans/CMPUT-333-Firewall/master/firewall%20expectations.png)
